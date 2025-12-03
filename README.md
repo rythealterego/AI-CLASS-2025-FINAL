@@ -1,37 +1,23 @@
-# AI PROGRAMMING PROJECT
+# AI_Programming_Project
 
-## Author
-**Name:** Ryan Gakinya  
-**Registration Number:** 2506767DAI
+## Student Details
+- **Name:** RYAN KIMANI GAKINYA
+- **Registration Number:** 250676DAI
+- **Unit:** DAI011 - Programming for AI
+- **Institution:** Africa International University (AIU)
 
 ## Project Title
-AI Programming Project – Python Fundamentals & Automation
+AI Course Assistant Chatbot (Rule-Based)
 
-## Project Description
-This project demonstrates essential Python programming concepts required in AI development including functions, file handling, user input, data manipulation, and modular programming.
+## Short Description
+This project implements a simple rule-based AI chatbot using Python.  
+The chatbot is designed as a course assistant for the "Programming for AI" unit.  
+It can answer frequently asked questions about the course, GitHub, deadlines, and provide motivational support.
 
 ## Python Libraries Used
-- os — file and system operations  
-- random — generating randomized values  
-- json — data storage and exchange  
-- datetime — timestamps and date handling  
-
-## Project Structure
-AI_Programming_Project/
-│
-├── README.md
-├── main.py
-├── utils/
-│   ├── file_handler.py
-│   ├── helpers.py
-│
-├── data/
-│   ├── students.json
-│
-└── screenshots/
-    └── sample_output.png
+- Python standard library only (no external libraries needed)
 
 ## How to Run the Code
-1. Clone the repository  
+1. Clone this repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/AI_Programming_Project.git
+   git clone https://github.com/rythealterego/AI-CLASS.git

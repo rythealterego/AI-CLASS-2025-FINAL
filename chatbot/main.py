@@ -1,5 +1,5 @@
 # AI Course Assistant Chatbot
-# Author: RYAN GAKINYA - 250676DAI
+# Author: RYAN KIMANI GAKINYA - 250676DAI
 # Unit: DAI011 Programming for AI - CAT2
 
 def get_response(user_input: str) -> str:
@@ -39,7 +39,7 @@ def get_response(user_input: str) -> str:
     # Intent 6: Asking about marks or grading
     if any(word in text for word in ["marks", "grade", "grading"]):
         return ("The CAT is marked out of 40, with 8 marks for GitHub, "
-                "20 marks for the Python project, and 12 marks for documentation and reflection.")
+                "20 marks for the Python project, and 12 marks for documentation and reflection. ")
 
     # Intent 7: Goodbye
     if any(word in text for word in ["bye", "goodbye", "see you"]):
